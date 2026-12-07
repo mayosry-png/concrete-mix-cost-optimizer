@@ -224,3 +224,15 @@ Data: I-Cheng Yeh, *Modeling of strength of high-performance concrete using arti
 neural networks*, Cement and Concrete Research 28(12), 1998, distributed by the UCI
 Machine Learning Repository. Prices: USGS Mineral Commodity Summaries 2025 and the
 sources listed in the price sheet.
+
+## 🇪🇬 شرح بالعربي
+
+<div dir="rtl">
+
+<p>المواصفة تطلب 30 MPa. أنهي خلطة نصبّها؟ المشروع ده يسعّر كل خلطة من أسعار وحدة منشورة، ويستخدم موديل المقاومة يختار أرخص خلطة تحقق الهدف، وبعد كده يقيس كام مرة القرار ده صمد على خلطات النموذج ما شافهاش.</p>
+
+<p>الأرقام عند هدف 30 MPa: أرخص خلطة متجرّبة تحقق الهدف بتكلفة <strong>63.70 USD/m³</strong> مقابل وسيط <strong>94.53</strong> للخلطات اللي حققته فعلاً، أي أقل بـ<strong>32.6%</strong>. الاختيار صمد <strong>92.0%</strong> من المرات من غير هامش أمان، و<strong>98.5%</strong> بهامش 5 MPa بتكلفة 6.57 USD/m³.</p>
+
+<p>الحدود: الأسعار متوسطات أمريكية عند المحطة وللمواد فقط، والـREADME بيحدد أي مكونات افتراضات مش إحصاءات منشورة. وفوق 45 MPa البيانات ما تضمنش 95% بأي هامش لحد 7 MPa، والمستودع بيقول كده بصراحة بدل ما يوعد بحاجة مش مضمونة.</p>
+
+</div>
