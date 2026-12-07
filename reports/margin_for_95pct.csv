@@ -1,0 +1,8 @@
+target_mpa,margin_mpa,precision,cheapest_eligible_cost,reached
+20,0.0,0.979,52.13,True
+25,2.0,0.969,57.16,True
+30,2.0,0.953,62.7,True
+35,2.0,0.952,70.18,True
+40,7.0,0.975,85.43,True
+45,,,,False
+50,,,,False

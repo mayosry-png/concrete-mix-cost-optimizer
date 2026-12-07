@@ -1,0 +1,84 @@
+{
+  "support_diagnostics": {
+    "search_pick_min_distance": 2.18,
+    "search_pick_max_distance": 3.38,
+    "tested_mixes_with_cement_below_120": 3,
+    "tested_mixes_with_cement_below_150": 57,
+    "tested_mixes_at_28_days": 417
+  },
+  "margin_used_mpa": 5.0,
+  "targets": {
+    "20": {
+      "recommended_cost_usd_per_m3": 57.16,
+      "median_measured_cost_usd_per_m3": 89.52,
+      "saving_vs_median_pct": 36.1,
+      "predicted_mpa": 26.73,
+      "measured_mpa": 27.87
+    },
+    "25": {
+      "recommended_cost_usd_per_m3": 61.7,
+      "median_measured_cost_usd_per_m3": 90.7,
+      "saving_vs_median_pct": 32.0,
+      "predicted_mpa": 32.1,
+      "measured_mpa": 33.66
+    },
+    "30": {
+      "recommended_cost_usd_per_m3": 63.7,
+      "median_measured_cost_usd_per_m3": 94.53,
+      "saving_vs_median_pct": 32.6,
+      "predicted_mpa": 37.4,
+      "measured_mpa": 40.86
+    },
+    "35": {
+      "recommended_cost_usd_per_m3": 69.19,
+      "median_measured_cost_usd_per_m3": 96.58,
+      "saving_vs_median_pct": 28.4,
+      "predicted_mpa": 45.16,
+      "measured_mpa": 49.25
+    },
+    "40": {
+      "recommended_cost_usd_per_m3": 69.19,
+      "median_measured_cost_usd_per_m3": 99.44,
+      "saving_vs_median_pct": 30.4,
+      "predicted_mpa": 45.16,
+      "measured_mpa": 49.25
+    },
+    "45": {
+      "recommended_cost_usd_per_m3": 89.53,
+      "median_measured_cost_usd_per_m3": 103.74,
+      "saving_vs_median_pct": 13.7,
+      "predicted_mpa": 55.86,
+      "measured_mpa": 57.22
+    },
+    "50": {
+      "recommended_cost_usd_per_m3": 89.53,
+      "median_measured_cost_usd_per_m3": 110.27,
+      "saving_vs_median_pct": 18.8,
+      "predicted_mpa": 55.86,
+      "measured_mpa": 57.22
+    }
+  },
+  "precision_at_margin_0": {
+    "20": 0.979,
+    "25": 0.933,
+    "30": 0.92,
+    "35": 0.888,
+    "40": 0.861,
+    "45": 0.79,
+    "50": 0.851
+  },
+  "margin_needed_for_95pct": {
+    "20": 0.0,
+    "25": 2.0,
+    "30": 2.0,
+    "35": 2.0,
+    "40": 7.0,
+    "45": null,
+    "50": null
+  },
+  "cost_range_usd_per_m3": {
+    "min": 51.13,
+    "median": 88.09,
+    "max": 146.47
+  }
+}
